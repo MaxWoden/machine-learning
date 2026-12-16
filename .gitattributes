@@ -1,0 +1,3 @@
+# The training metadata records the SHA-256 of the original manifest bytes.
+coursework/data/manifest.csv -text
+coursework/**/*.csv whitespace=cr-at-eol

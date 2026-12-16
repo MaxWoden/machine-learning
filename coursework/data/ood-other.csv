@@ -1,0 +1,61 @@
+path,split,taxon,observation_id,kind,source,source_url,author,license
+images/ood-other/419356583.jpg,ood_val,Spizella pusilla,419356583,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772818226,JD Flores,CC0
+images/ood-other/419357171.jpg,ood_val,Ardea herodias,419357171,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772819081,ayden,CC BY
+images/ood-other/419355651.jpg,ood_val,Sturnella magna,419355651,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772815651,Annika Lindqvist,CC BY
+images/ood-other/419354533.jpg,ood_val,Cyanocitta cristata,419354533,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772809754,Joshua Johnson,CC BY
+images/ood-other/419350565.jpg,ood_val,Junco hyemalis,419350565,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772805395,bluefeathers,CC BY
+images/ood-other/419350451.jpg,ood_val,Passer domesticus,419350451,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772804362,Linda Jo Conn,CC BY
+images/ood-other/419355273.jpg,ood_val,Bucephala albeola,419355273,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772814574,bluefeathers,CC BY
+images/ood-other/419353113.jpg,ood_val,Ninox novaeseelandiae,419353113,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772802457,Joe Dillon,CC BY
+images/ood-other/419356537.jpg,ood_val,Dryobates scalaris,419356537,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772818113,JD Flores,CC0
+images/ood-other/419357123.jpg,ood_val,Meleagris gallopavo,419357123,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772818944,JD Flores,CC0
+images/ood-other/419354452.jpg,ood_val,Luscinia svecica,419354452,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772813072,Oleg Kosterin,CC BY
+images/ood-other/419350414.jpg,ood_val,Baeolophus bicolor,419350414,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772805043,Sandy Wolkenberg,CC BY
+images/ood-other/419352012.jpg,ood_val,Cyanoramphus novaezelandiae,419352012,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772808297,Shaun Lee,CC BY
+images/ood-other/419351846.jpg,ood_val,Zonotrichia leucophrys,419351846,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772808047,Linda Jo Conn,CC BY
+images/ood-other/419356451.jpg,ood_val,Pooecetes gramineus,419356451,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772817865,JD Flores,CC0
+images/ood-other/419350742.jpg,ood_test,Chroicocephalus bulleri,419350742,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772805788,Aalbert Rebergen,CC BY
+images/ood-other/419351762.jpg,ood_test,Charadrius vociferus,419351762,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772807568,M. Whitson,CC BY
+images/ood-other/419355385.jpg,ood_test,Lanius ludovicianus,419355385,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772815095,Annika Lindqvist,CC BY
+images/ood-other/419350407.jpg,ood_test,Leuconotopicus villosus,419350407,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772805025,Sandy Wolkenberg,CC BY
+images/ood-other/419355923.jpg,ood_test,Colaptes auratus,419355923,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772816401,shzimmer,CC BY
+images/ood-other/419354403.jpg,ood_test,Zenaida asiatica,419354403,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772813391,Theo Summer,CC0
+images/ood-other/419355719.jpg,ood_test,Setophaga coronata,419355719,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772815773,Cricket Raspet,CC BY
+images/ood-other/419355152.jpg,ood_test,Megaceryle alcyon,419355152,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772814618,Annika Lindqvist,CC BY
+images/ood-other/419350419.jpg,ood_test,Poecile atricapillus,419350419,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772805058,Sandy Wolkenberg,CC BY
+images/ood-other/419356097.jpg,ood_test,Haemorhous mexicanus,419356097,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772816724,shzimmer,CC BY
+images/ood-other/419355718.jpg,ood_test,Dryobates pubescens,419355718,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772815542,Cricket Raspet,CC BY
+images/ood-other/419353702.jpg,ood_test,Elanus leucurus,419353702,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772811708,Ricardo Betancourt Sánchez,CC BY
+images/ood-other/419351305.jpg,ood_test,Neochmia temporalis,419351305,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772806852,Johan Px,CC BY
+images/ood-other/419356283.jpg,ood_test,Troglodytes aedon,419356283,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772817183,Annika Lindqvist,CC BY
+images/ood-other/419354480.jpg,ood_test,Aythya collaris,419354480,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772813584,Kathryn Papoulias,CC BY
+images/ood-other/419353106.jpg,ood_val,Carex divulsa,419353106,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772802324,Joe Dillon,CC BY
+images/ood-other/419353127.jpg,ood_val,Arrhenatherum elatius,419353127,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772802739,Joe Dillon,CC BY
+images/ood-other/419354922.jpg,ood_val,Castilleja chromosa,419354922,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772814114,colorful-corvid,CC BY
+images/ood-other/419356473.jpg,ood_val,Alisma plantago-aquatica,419356473,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772817798,Oleg Kosterin,CC BY
+images/ood-other/419355333.jpg,ood_val,Monotropa uniflora,419355333,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772814937,Chline River,CC BY
+images/ood-other/419356686.jpg,ood_val,Hordeum jubatum,419356686,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772818303,Oleg Kosterin,CC BY
+images/ood-other/419353286.jpg,ood_val,Cestrum parqui,419353286,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772816975,Kevin Jäger,CC BY
+images/ood-other/419357122.jpg,ood_val,Gunnera tinctoria,419357122,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772818934,John Barkla,CC BY
+images/ood-other/419353087.jpg,ood_val,Wahlenbergia violacea,419353087,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772802059,Joe Dillon,CC BY
+images/ood-other/419353121.jpg,ood_val,Bellardia viscosa,419353121,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772802682,Joe Dillon,CC BY
+images/ood-other/419353095.jpg,ood_val,Passiflora tetrandra,419353095,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772802201,Joe Dillon,CC BY
+images/ood-other/419353085.jpg,ood_val,Bromus catharticus,419353085,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772801988,Joe Dillon,CC BY
+images/ood-other/419354717.jpg,ood_val,Typha angustifolia,419354717,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772813881,Oleg Kosterin,CC BY
+images/ood-other/419355760.jpg,ood_val,Cardiospermum halicacabum,419355760,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772815952,Annika Lindqvist,CC BY
+images/ood-other/419353125.jpg,ood_val,Holcus lanatus,419353125,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772802684,Joe Dillon,CC BY
+images/ood-other/419353089.jpg,ood_test,Festuca myuros,419353089,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772802068,Joe Dillon,CC BY
+images/ood-other/419353119.jpg,ood_test,Juncus edgariae,419353119,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772802621,Joe Dillon,CC BY
+images/ood-other/419355749.jpg,ood_test,Geobalanus oblongifolius,419355749,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772815925,Scott Allen Davis,CC BY
+images/ood-other/419353086.jpg,ood_test,Myosotis discolor,419353086,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772802024,Joe Dillon,CC BY
+images/ood-other/419353110.jpg,ood_test,Hypericum androsaemum,419353110,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772802399,Joe Dillon,CC BY
+images/ood-other/419353752.jpg,ood_test,Pultenaea spinosa,419353752,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772811846,jrg4d,CC0
+images/ood-other/419354595.jpg,ood_test,Mitchella repens,419354595,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772813772,Sean Feirstein,CC BY
+images/ood-other/419356110.jpg,ood_test,Gahnia radula,419356110,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772816730,Eamonn Culhane,CC BY
+images/ood-other/419353103.jpg,ood_test,Parsonsia capsularis,419353103,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772802278,Joe Dillon,CC BY
+images/ood-other/419356268.jpg,ood_test,Veronica arvensis,419356268,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772817017,zebedeugalinha,CC BY
+images/ood-other/419353441.jpg,ood_test,Bistorta vivipara,419353441,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772810248,Laura Holloway,CC0
+images/ood-other/419353750.jpg,ood_test,Lygodium japonicum,419353750,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772811936,Sean Feirstein,CC BY
+images/ood-other/419353118.jpg,ood_test,Juncus tenuis,419353118,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772802647,Joe Dillon,CC BY
+images/ood-other/419354045.jpg,ood_test,Prunus spinosa,419354045,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772812229,jrg4d,CC0
+images/ood-other/419353099.jpg,ood_test,Muehlenbeckia australis,419353099,non_mushroom,iNaturalist,https://www.inaturalist.org/photos/772802231,Joe Dillon,CC BY

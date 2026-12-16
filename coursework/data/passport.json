@@ -1,0 +1,326 @@
+{
+  "metadata_url": "https://ptak.felk.cvut.cz/plants/DanishFungiDataset/DanishFungi2024-Mini.zip",
+  "metadata_sha256": "b5a1aa5d4cab62863b1a6b051449a52797af56b6b41600449a283d2ac01d198f",
+  "images_url": "https://ptak.felk.cvut.cz/plants/DanishFungiDataset/DF20-300px.tar.gz",
+  "terms_url": "https://github.com/BohemianVRA/DanishFungiDataset#license",
+  "seed": 429,
+  "country": "DK",
+  "classes": {
+    "Agaricus campestris": {
+      "train": {
+        "observations": 259,
+        "photos": 474
+      },
+      "pubtest": {
+        "observations": 29,
+        "photos": 57
+      }
+    },
+    "Agaricus xanthodermus": {
+      "train": {
+        "observations": 222,
+        "photos": 389
+      },
+      "pubtest": {
+        "observations": 19,
+        "photos": 43
+      }
+    },
+    "Amanita citrina": {
+      "train": {
+        "observations": 107,
+        "photos": 192
+      },
+      "pubtest": {
+        "observations": 10,
+        "photos": 21
+      }
+    },
+    "Amanita muscaria": {
+      "train": {
+        "observations": 609,
+        "photos": 830
+      },
+      "pubtest": {
+        "observations": 69,
+        "photos": 104
+      }
+    },
+    "Amanita pantherina": {
+      "train": {
+        "observations": 178,
+        "photos": 303
+      },
+      "pubtest": {
+        "observations": 21,
+        "photos": 36
+      }
+    },
+    "Amanita phalloides": {
+      "train": {
+        "observations": 194,
+        "photos": 334
+      },
+      "pubtest": {
+        "observations": 22,
+        "photos": 36
+      }
+    },
+    "Amanita rubescens": {
+      "train": {
+        "observations": 338,
+        "photos": 693
+      },
+      "pubtest": {
+        "observations": 39,
+        "photos": 85
+      }
+    },
+    "Boletus edulis": {
+      "train": {
+        "observations": 461,
+        "photos": 771
+      },
+      "pubtest": {
+        "observations": 50,
+        "photos": 93
+      }
+    },
+    "Mycena galericulata": {
+      "train": {
+        "observations": 552,
+        "photos": 1087
+      },
+      "pubtest": {
+        "observations": 62,
+        "photos": 128
+      }
+    },
+    "Russula cyanoxantha": {
+      "train": {
+        "observations": 221,
+        "photos": 421
+      },
+      "pubtest": {
+        "observations": 28,
+        "photos": 45
+      }
+    },
+    "Russula ochroleuca": {
+      "train": {
+        "observations": 333,
+        "photos": 625
+      },
+      "pubtest": {
+        "observations": 38,
+        "photos": 73
+      }
+    },
+    "Russula vesca": {
+      "train": {
+        "observations": 201,
+        "photos": 363
+      },
+      "pubtest": {
+        "observations": 24,
+        "photos": 37
+      }
+    }
+  },
+  "official_shared_observation_ids": 0,
+  "max_train_observations_per_class": 84,
+  "image_retrieval": "One image per labelled DF24-Mini observation using original media URLs from GBIF. The photo may differ from the benchmark crop.",
+  "occurrence_source": "https://www.gbif.org/dataset/84d26682-f762-11e1-a439-00145eb45e9a",
+  "missing_source_images": [
+    {
+      "observation_id": "gbif:2238086302",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238148715",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238153070",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238179097",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238213579",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238214774",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238357660",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238359429",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238381849",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238383382",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238428808",
+      "error": "No matching decodable atlas photo"
+    },
+    {
+      "observation_id": "gbif:2238437217",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238446344",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238479831",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238495198",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238496967",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238497070",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238500214",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238502198",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238503443",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238507064",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238526503",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238550767",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238557534",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238557903",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238575723",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238586221",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238589015",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2238589746",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2269197866",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2273187589",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2332529064",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2351007865",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "observation_id": "gbif:2382324540",
+      "error": "No matching decodable atlas photo"
+    },
+    {
+      "observation_id": "gbif:2427873345",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2821588337",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2851427364",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2862700427",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2864897340",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2864898344",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2874311344",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2898624432",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2901948394",
+      "error": "GBIF taxon or dataset changed"
+    },
+    {
+      "observation_id": "gbif:2984619389",
+      "error": "GBIF taxon or dataset changed"
+    }
+  ],
+  "exact_pixel_duplicates_removed": [
+    {
+      "kept": "images/df24-atlas/2238551781.jpg",
+      "removed": "images/df24-atlas/2238552637.jpg"
+    },
+    {
+      "kept": "images/df24-atlas/2238553514.jpg",
+      "removed": "images/df24-atlas/2238574837.jpg"
+    },
+    {
+      "kept": "images/df24-atlas/2964206466.jpg",
+      "removed": "images/df24-atlas/2964213468.jpg"
+    }
+  ]
+}

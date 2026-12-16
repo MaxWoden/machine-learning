@@ -1,0 +1,491 @@
+{
+  "manifest_sha256": "12c4d13bdd34ef3dc0de38fe14312357c7882ffec247f287e9015507c2e72d7e",
+  "classes": [
+    "Agaricus campestris",
+    "Agaricus xanthodermus",
+    "Amanita citrina",
+    "Amanita muscaria",
+    "Amanita pantherina",
+    "Amanita phalloides",
+    "Amanita rubescens",
+    "Boletus edulis",
+    "Mycena galericulata",
+    "Russula cyanoxantha",
+    "Russula ochroleuca",
+    "Russula vesca"
+  ],
+  "selected_variant": "finetuned",
+  "selection_rule": "mean(known_correct_and_accepted_rate, unknown_rejection_rate) on validation",
+  "variants": {
+    "frozen_head": {
+      "validation": {
+        "temperature": 1.5857759714126587,
+        "threshold": 0.7523051500320435,
+        "selection": {
+          "known_total": 284,
+          "known_accepted": 76,
+          "known_correct_accepted": 68,
+          "known_coverage": 0.2676056338028169,
+          "known_accuracy_when_accepted": 0.8947368421052632,
+          "unknown_total": 85,
+          "unknown_false_accepts": 7,
+          "unknown_false_acceptance_rate": 0.08235294117647059,
+          "balanced_objective": 0.5785418392709196
+        },
+        "top1": 0.5950704216957092,
+        "top3": 0.8204225301742554,
+        "macro_f1": 0.6027248501777649
+      },
+      "test": {
+        "top1": 0.625,
+        "top3": 0.8636363744735718,
+        "macro_f1": 0.6213390231132507,
+        "ood_by_kind": {
+          "degraded": {
+            "total": 20,
+            "false_accepts": 1,
+            "false_acceptance_rate": 0.05
+          },
+          "not_fungus": {
+            "total": 30,
+            "false_accepts": 3,
+            "false_acceptance_rate": 0.1
+          },
+          "unknown_fungus": {
+            "total": 40,
+            "false_accepts": 2,
+            "false_acceptance_rate": 0.05
+          }
+        },
+        "selective": {
+          "known_total": 264,
+          "known_accepted": 76,
+          "known_correct_accepted": 68,
+          "known_coverage": 0.2878787878787879,
+          "known_accuracy_when_accepted": 0.8947368421052632,
+          "unknown_total": 90,
+          "unknown_false_accepts": 6,
+          "unknown_false_acceptance_rate": 0.06666666666666667,
+          "balanced_objective": 0.5954545454545455
+        },
+        "reference_audit": {
+          "poisonous_test_images": 86,
+          "poisonous_predicted_as_edible": 11,
+          "poisonous_accepted_as_edible": 1,
+          "example_paths": [
+            "images/df24-atlas/2238332842.jpg",
+            "images/df24-atlas/2421823912.jpg",
+            "images/df24-atlas/2238564181.jpg",
+            "images/df24-atlas/2238556454.jpg",
+            "images/df24-atlas/2238551387.jpg"
+          ]
+        }
+      },
+      "confusion": [
+        [
+          15,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          8,
+          1,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          8,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          21,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          13,
+          1,
+          3,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          17,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          9,
+          1,
+          1,
+          3,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          20,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          14,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          12,
+          3,
+          5
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          0,
+          2,
+          0,
+          1,
+          1,
+          1,
+          13,
+          3
+        ],
+        [
+          3,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          2,
+          0,
+          0,
+          1,
+          15
+        ]
+      ]
+    },
+    "finetuned": {
+      "validation": {
+        "temperature": 2.2492032051086426,
+        "threshold": 0.5522465705871582,
+        "selection": {
+          "known_total": 284,
+          "known_accepted": 144,
+          "known_correct_accepted": 123,
+          "known_coverage": 0.5070422535211268,
+          "known_accuracy_when_accepted": 0.8541666666666666,
+          "unknown_total": 85,
+          "unknown_false_accepts": 10,
+          "unknown_false_acceptance_rate": 0.11764705882352941,
+          "balanced_objective": 0.6577257663628832
+        },
+        "top1": 0.6267605423927307,
+        "top3": 0.8380281925201416,
+        "macro_f1": 0.626086413860321
+      },
+      "test": {
+        "top1": 0.6780303120613098,
+        "top3": 0.8939393758773804,
+        "macro_f1": 0.6851945519447327,
+        "ood_by_kind": {
+          "degraded": {
+            "total": 20,
+            "false_accepts": 2,
+            "false_acceptance_rate": 0.1
+          },
+          "not_fungus": {
+            "total": 30,
+            "false_accepts": 7,
+            "false_acceptance_rate": 0.23333333333333334
+          },
+          "unknown_fungus": {
+            "total": 40,
+            "false_accepts": 13,
+            "false_acceptance_rate": 0.325
+          }
+        },
+        "selective": {
+          "known_total": 264,
+          "known_accepted": 150,
+          "known_correct_accepted": 126,
+          "known_coverage": 0.5681818181818182,
+          "known_accuracy_when_accepted": 0.84,
+          "unknown_total": 90,
+          "unknown_false_accepts": 22,
+          "unknown_false_acceptance_rate": 0.24444444444444444,
+          "balanced_objective": 0.6164141414141414
+        },
+        "reference_audit": {
+          "poisonous_test_images": 86,
+          "poisonous_predicted_as_edible": 12,
+          "poisonous_accepted_as_edible": 4,
+          "example_paths": [
+            "images/df24-atlas/2238556454.jpg",
+            "images/df24-atlas/2984633371.jpg",
+            "images/df24-atlas/2238332842.jpg",
+            "images/df24-atlas/2964209477.jpg",
+            "images/df24-atlas/2238495401.jpg"
+          ]
+        }
+      },
+      "confusion": [
+        [
+          16,
+          4,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          5,
+          11,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          9,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          21,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          16,
+          1,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          1,
+          15,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          2,
+          0,
+          11,
+          1,
+          0,
+          3,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          21,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          17,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          12,
+          4,
+          4
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          1,
+          17,
+          2
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          0,
+          1,
+          3,
+          13
+        ]
+      ]
+    }
+  }
+}

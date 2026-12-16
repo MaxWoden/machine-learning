@@ -1,0 +1,33 @@
+{
+  "input_size": 160,
+  "resize_size": 183,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "classes": [
+    "Agaricus campestris",
+    "Agaricus xanthodermus",
+    "Amanita citrina",
+    "Amanita muscaria",
+    "Amanita pantherina",
+    "Amanita phalloides",
+    "Amanita rubescens",
+    "Boletus edulis",
+    "Mycena galericulata",
+    "Russula cyanoxantha",
+    "Russula ochroleuca",
+    "Russula vesca"
+  ],
+  "temperature": 2.2492032051086426,
+  "threshold": 0.5522465705871582,
+  "variant": "finetuned",
+  "manifest_sha256": "12c4d13bdd34ef3dc0de38fe14312357c7882ffec247f287e9015507c2e72d7e",
+  "model_sha256": "84727aa2925c76311a8fd9c9dce1ebdc0f7f4636a7174b88c0d567e0a9c4185b"
+}

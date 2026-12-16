@@ -1,0 +1,458 @@
+{
+  "date": "2026-12-09",
+  "models": {
+    "generation": "qwen2.5:3b",
+    "embeddings": "bge-m3"
+  },
+  "corpusSha256": "b255fd658bc9f2a94bb56935266a056f08669d67a9797089e5842f447bb5d269",
+  "retrieval": {
+    "articles": {
+      "indexedArticles": 9,
+      "topK": 1
+    },
+    "chunks": {
+      "indexedChunks": 13,
+      "topK": 5,
+      "maxWords": 70,
+      "overlapWords": 18
+    }
+  },
+  "method": {
+    "source": "Совпадение считается, когда среди указанных источников есть эталонная статья.",
+    "answer": "Ручная оценка запрошенных фактов. «Верно» означает, что покрыты основные части вопроса. «Частично» означает существенный пропуск без неверного утверждения. «Неточно» означает неверное утверждение.",
+    "refusal": "На вопросе вне справочника ответ должен совпасть с фразой «в лекции этого нет» и не содержать источников."
+  },
+  "summary": {
+    "articles": {
+      "expectedSourceCited": 12,
+      "fullAnswers": 6,
+      "partialAnswers": 5,
+      "incorrectAnswers": 1,
+      "correctRefusals": 3
+    },
+    "chunks": {
+      "expectedSourceCited": 12,
+      "fullAnswers": 9,
+      "partialAnswers": 3,
+      "incorrectAnswers": 0,
+      "correctRefusals": 3
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "question": "Я передал value в textarea. Почему при наборе символы исчезают?",
+      "expected": "Обработчик onChange должен сразу записывать event.target.value в состояние, из которого взят value.",
+      "article": "react-input",
+      "articles": {
+        "answer": "Потребуется добавить обработчик onChange для автоматического обновления состояния, чтобы текст сохранялся. Исправление: передайте value вместе с обработчиком onChange.",
+        "sources": [
+          {
+            "articleId": "react-input",
+            "chunk": 1
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "частично",
+        "note": "Назван onChange. Пропущено обновление состояния значением event.target.value."
+      },
+      "chunks": {
+        "answer": "При изменении значения в textarea без изменения свойства value React не обновляет состояние, и текст исчезает",
+        "sources": [
+          {
+            "articleId": "react-input",
+            "chunk": 1
+          },
+          {
+            "articleId": "react-identity",
+            "chunk": 2
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "частично",
+        "note": "Объяснена связь с value. Пропущен обработчик onChange и добавлен фрагмент о смене ключей, который с полем ввода не связан."
+      }
+    },
+    {
+      "id": 2,
+      "question": "Как сделать одну выбранную беседу общей для списка диалогов и окна переписки?",
+      "expected": "Хранить выбор у общего родителя, передать значение через props и обработать выбор дочерним обратным вызовом.",
+      "article": "react-shared",
+      "articles": {
+        "answer": "Храните идентификатор выбора в ближайшем общем родителе. Родитель передаёт выбранное значение дочерним компонентам через props.",
+        "sources": [
+          {
+            "articleId": "react-shared",
+            "chunk": 1
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "частично",
+        "note": "Названы общий родитель и props. Пропущен обработчик выбора."
+      },
+      "chunks": {
+        "answer": "Храните идентификатор выбора в общем родителе, передав его через props. Список получает обработчик выбора и вызывает его при нажатии на строку.",
+        "sources": [
+          {
+            "articleId": "react-shared",
+            "chunk": 1
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "верно"
+      }
+    },
+    {
+      "id": 3,
+      "question": "Что произойдёт с локальным состоянием, если дать компоненту другой key?",
+      "expected": "React создаст новый экземпляр компонента и заново инициализирует его локальное состояние.",
+      "article": "react-identity",
+      "articles": {
+        "answer": "Создаётся новое состояние и начальное состояние создаётся заново.",
+        "sources": [
+          {
+            "articleId": "react-identity",
+            "chunk": 1
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "верно"
+      },
+      "chunks": {
+        "answer": "локальное состояние создаётся заново",
+        "sources": [
+          {
+            "articleId": "react-identity",
+            "chunk": 1
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "верно"
+      }
+    },
+    {
+      "id": 4,
+      "question": "Почему черновик переживает переключение вкладки, но исчезает при выборе другого чата в том же режиме?",
+      "expected": "Панели режимов остаются смонтированными и скрываются через hidden. При смене диалога меняется key панели.",
+      "article": "react-identity",
+      "articles": {
+        "answer": "Черновик сохраняется из-за того, что панель остается в дереве React с прежним ключом. При выборе другого чата ключ изменяется, и реактивное состояние перестает работать.",
+        "sources": [
+          {
+            "articleId": "react-identity",
+            "chunk": 1
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "неточно",
+        "note": "Верно объяснено сохранение черновика. Сброс состояния при смене чата ошибочно описан как прекращение работы состояния."
+      },
+      "chunks": {
+        "answer": "Потому что ключ панели Workspace меняется при выборе другого чата в том же режиме, что уничтожает локальное состояние черновика.",
+        "sources": [
+          {
+            "articleId": "react-identity",
+            "chunk": 2
+          },
+          {
+            "articleId": "react-identity",
+            "chunk": 1
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "частично",
+        "note": "Объяснён сброс черновика при смене ключа. Пропущена причина его сохранения при переключении вкладок."
+      }
+    },
+    {
+      "id": 5,
+      "question": "Какой файл в App Router должен отвечать за адрес /lessons?",
+      "expected": "app/lessons/page.tsx с экспортом компонента страницы по умолчанию.",
+      "article": "next-routes",
+      "articles": {
+        "answer": "Файл app/lessons/page.tsx должен отвечать за адрес /lessons.",
+        "sources": [
+          {
+            "articleId": "next-routes",
+            "chunk": 1
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "верно"
+      },
+      "chunks": {
+        "answer": "app/lessons/page.tsx",
+        "sources": [
+          {
+            "articleId": "next-routes",
+            "chunk": 1
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "верно"
+      }
+    },
+    {
+      "id": 6,
+      "question": "Как одним маршрутом обслужить страницы /lessons/17 и /lessons/42?",
+      "expected": "Создать динамический сегмент [id] и файл app/lessons/[id]/page.tsx.",
+      "article": "next-routes",
+      "articles": {
+        "answer": "Динамический сегмент в квадратных скобках используется для обслуживания разных уроков по идентификатору. Файл app/lessons/[id]/page.tsx задаёт маршрут для /lessons/17 и /lessons/42.",
+        "sources": [
+          {
+            "articleId": "next-routes",
+            "chunk": 1
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "верно"
+      },
+      "chunks": {
+        "answer": "Динамический сегмент в квадратных скобках используется для обслуживания разных уроков по идентификатору, так что для /lessons/17 и /lessons/42 будет использоваться файл app/lessons/[id]/page.tsx.",
+        "sources": [
+          {
+            "articleId": "next-routes",
+            "chunk": 1
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "верно"
+      }
+    },
+    {
+      "id": 7,
+      "question": "Куда поместить общее меню двух страниц раздела learn, чтобы оно сохранялось при переходе?",
+      "expected": "В общий app/learn/layout.tsx, а содержимое вложенной страницы вывести через children.",
+      "article": "next-layout",
+      "articles": {
+        "answer": "Меню можно поместить в файл app/learn/layout.tsx рядом с областью для children.",
+        "sources": [
+          {
+            "articleId": "next-layout",
+            "chunk": 1
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "верно"
+      },
+      "chunks": {
+        "answer": "Поместите общее меню в файл app/learn/layout.tsx",
+        "sources": [
+          {
+            "articleId": "next-layout",
+            "chunk": 1
+          },
+          {
+            "articleId": "next-layout",
+            "chunk": 2
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "верно"
+      }
+    },
+    {
+      "id": 8,
+      "question": "Где в Next.js поставить 'use client', если кнопка вызывает getUserMedia?",
+      "expected": "В начале файла клиентской кнопки, перед импортами. Вызов браузерного API можно выполнить в обработчике нажатия.",
+      "article": "next-client",
+      "articles": {
+        "answer": "В начале файла перед импортами задайте директиву 'use client'.",
+        "sources": [
+          {
+            "articleId": "next-client",
+            "chunk": 1
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "верно"
+      },
+      "chunks": {
+        "answer": "Директива 'use client' нужно поставить перед импортами в начале файла, где находится кнопка с onClick, локальное состояние или доступ к микрофону.",
+        "sources": [
+          {
+            "articleId": "next-client",
+            "chunk": 1
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "верно"
+      }
+    },
+    {
+      "id": 9,
+      "question": "Из какой базы и каких таблиц Контур читает историю при запуске?",
+      "expected": "Из PostgreSQL, база kontur_rag, таблицы chats и messages.",
+      "article": "kontur-storage",
+      "articles": {
+        "answer": "Контур читает историю из базы kontur_rag в таблице chats.",
+        "sources": [
+          {
+            "articleId": "kontur-storage",
+            "chunk": 1
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "частично",
+        "note": "Названа таблица chats. Пропущена messages."
+      },
+      "chunks": {
+        "answer": "Контур читает историю диалогов из базы kontur_rag в таблице chats, а сообщения из таблицы messages.",
+        "sources": [
+          {
+            "articleId": "kontur-storage",
+            "chunk": 1
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "верно"
+      }
+    },
+    {
+      "id": 10,
+      "question": "Что станет с фотографией внутри сообщения после удаления диалога?",
+      "expected": "Файл удаляется с диска вместе с папкой чата, а сообщение удаляется из PostgreSQL.",
+      "article": "kontur-storage",
+      "articles": {
+        "answer": "Фотография исчезнет после удаления диалога.",
+        "sources": [
+          {
+            "articleId": "kontur-storage",
+            "chunk": 1
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "частично",
+        "note": "Сказано, что фото исчезнет. Пропущено удаление файла с диска и сообщения из базы."
+      },
+      "chunks": {
+        "answer": "Фотография из сообщения исчезает после удаления диалога",
+        "sources": [
+          {
+            "articleId": "kontur-storage",
+            "chunk": 2
+          },
+          {
+            "articleId": "kontur-storage",
+            "chunk": 1
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "частично",
+        "note": "Сказано, что фото исчезнет. Пропущено удаление файла с диска и сообщения из базы."
+      }
+    },
+    {
+      "id": 11,
+      "question": "Через сколько секунд Recorder сам завершит запись и как задать вопрос при отказе в доступе к микрофону?",
+      "expected": "Через 30 секунд. Вместо записи можно выбрать аудиофайл.",
+      "article": "kontur-audio",
+      "articles": {
+        "answer": "Recorder сам завершит запись через 30 секунд. Если пользователь запретил доступ к микрофону, интерфейс предлагает выбрать готовый аудиофайл.",
+        "sources": [
+          {
+            "articleId": "kontur-audio",
+            "chunk": 1
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "верно"
+      },
+      "chunks": {
+        "answer": "Recorder сам завершит запись через 30 секунд. При отказе в доступе к микрофону, пользователь может выбрать готовый аудиофайл размером не более 20 МиБ.",
+        "sources": [
+          {
+            "articleId": "kontur-audio",
+            "chunk": 1
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "верно"
+      }
+    },
+    {
+      "id": 12,
+      "question": "Как освобождается временный URL предпросмотра после замены изображения?",
+      "expected": "Функция очистки useMediaUrl вызывает URL.revokeObjectURL.",
+      "article": "kontur-photo",
+      "articles": {
+        "answer": "Функция очистки вызывается при изменении файла или размонтировании компонента, что освобождает временный URL предпросмотра.",
+        "sources": [
+          {
+            "articleId": "kontur-photo",
+            "chunk": 1
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "частично",
+        "note": "Указан вызов функции очистки. Пропущен метод URL.revokeObjectURL."
+      },
+      "chunks": {
+        "answer": "Функция очистки вызывается при замене файла или размонтировании компонента, что вызывает URL.revokeObjectURL.",
+        "sources": [
+          {
+            "articleId": "kontur-photo",
+            "chunk": 1
+          }
+        ],
+        "expectedSourceCited": true,
+        "assessment": "верно"
+      }
+    },
+    {
+      "id": 13,
+      "question": "По какому расписанию Контур делает резервную копию IndexedDB?",
+      "expected": "в лекции этого нет",
+      "article": null,
+      "articles": {
+        "answer": "в лекции этого нет",
+        "sources": [],
+        "expectedSourceCited": null,
+        "assessment": "верный отказ"
+      },
+      "chunks": {
+        "answer": "в лекции этого нет",
+        "sources": [],
+        "expectedSourceCited": null,
+        "assessment": "верный отказ"
+      }
+    },
+    {
+      "id": 14,
+      "question": "Сколько минут Next.js хранит ответ нашего каталога в серверном кэше?",
+      "expected": "в лекции этого нет",
+      "article": null,
+      "articles": {
+        "answer": "в лекции этого нет",
+        "sources": [],
+        "expectedSourceCited": null,
+        "assessment": "верный отказ"
+      },
+      "chunks": {
+        "answer": "в лекции этого нет",
+        "sources": [],
+        "expectedSourceCited": null,
+        "assessment": "верный отказ"
+      }
+    },
+    {
+      "id": 15,
+      "question": "Какая точность у YOLO на наборе фотографий котят?",
+      "expected": "в лекции этого нет",
+      "article": null,
+      "articles": {
+        "answer": "в лекции этого нет",
+        "sources": [],
+        "expectedSourceCited": null,
+        "assessment": "верный отказ"
+      },
+      "chunks": {
+        "answer": "в лекции этого нет",
+        "sources": [],
+        "expectedSourceCited": null,
+        "assessment": "верный отказ"
+      }
+    }
+  ]
+}

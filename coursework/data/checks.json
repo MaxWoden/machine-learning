@@ -1,0 +1,86 @@
+{
+  "images": 1726,
+  "splits": {
+    "test": 264,
+    "ood_test": 90,
+    "val": 284,
+    "ood_val": 85,
+    "train": 1003
+  },
+  "per_species": {
+    "Amanita rubescens": {
+      "test": 24,
+      "val": 24,
+      "train": 84
+    },
+    "Agaricus campestris": {
+      "test": 24,
+      "val": 23,
+      "train": 82
+    },
+    "Amanita pantherina": {
+      "test": 21,
+      "val": 24,
+      "train": 84
+    },
+    "Mycena galericulata": {
+      "test": 24,
+      "val": 24,
+      "train": 84
+    },
+    "Amanita muscaria": {
+      "test": 24,
+      "val": 24,
+      "train": 83
+    },
+    "Russula vesca": {
+      "test": 24,
+      "val": 24,
+      "train": 84
+    },
+    "Russula cyanoxantha": {
+      "test": 24,
+      "val": 24,
+      "train": 84
+    },
+    "Agaricus xanthodermus": {
+      "test": 19,
+      "val": 24,
+      "train": 83
+    },
+    "Boletus edulis": {
+      "test": 24,
+      "val": 24,
+      "train": 84
+    },
+    "Russula ochroleuca": {
+      "test": 24,
+      "val": 24,
+      "train": 83
+    },
+    "Amanita citrina": {
+      "test": 10,
+      "val": 21,
+      "train": 84
+    },
+    "Amanita phalloides": {
+      "test": 22,
+      "val": 24,
+      "train": 84
+    }
+  },
+  "ood": {
+    "ood_test": {
+      "unknown_fungus": 40,
+      "degraded": 20,
+      "not_fungus": 30
+    },
+    "ood_val": {
+      "unknown_fungus": 20,
+      "degraded": 35,
+      "not_fungus": 30
+    }
+  },
+  "observation_overlap": 0,
+  "identical_image_overlap": 0
+}

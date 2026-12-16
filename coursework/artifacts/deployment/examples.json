@@ -1,0 +1,35 @@
+{
+  "known": {
+    "split": "test",
+    "path": "images/df24-atlas/2868477464.jpg",
+    "observation_id": "gbif:2868477464",
+    "kind": "known_species",
+    "taxon": "Amanita muscaria",
+    "predicted_taxon": "Amanita muscaria",
+    "confidence": 0.9995412826538086,
+    "accepted": true,
+    "correct": true
+  },
+  "unknown": {
+    "split": "ood_test",
+    "path": "images/df24-atlas/2238590142.jpg",
+    "observation_id": "gbif:2238590142",
+    "kind": "unknown_fungus",
+    "taxon": "Agaricus arvensis",
+    "predicted_taxon": "Russula vesca",
+    "confidence": 0.24783912301063538,
+    "accepted": false,
+    "correct": false
+  },
+  "confusion": {
+    "split": "test",
+    "path": "images/df24-atlas/2238556454.jpg",
+    "observation_id": "gbif:2238556454",
+    "kind": "known_species",
+    "taxon": "Agaricus xanthodermus",
+    "predicted_taxon": "Agaricus campestris",
+    "confidence": 0.930508553981781,
+    "accepted": true,
+    "correct": false
+  }
+}

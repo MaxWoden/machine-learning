@@ -1,0 +1,122 @@
+{
+  "Agaricus campestris": {
+    "name": "Шампиньон обыкновенный",
+    "reference": "Справочник относит этот вид к съедобным. Похожие шампиньоны могут быть ядовитыми.",
+    "scientificName": "Agaricus campestris",
+    "source": {
+      "title": "Микологический справочник First Nature",
+      "url": "https://www.first-nature.com/fungi/agaricus-campestris.php"
+    },
+    "status": "edible"
+  },
+  "Agaricus xanthodermus": {
+    "name": "Шампиньон желтокожий",
+    "reference": "Ядовитый вид, который может вызывать желудочно-кишечное отравление.",
+    "scientificName": "Agaricus xanthodermus",
+    "source": {
+      "title": "Департамент здравоохранения штата Виктория",
+      "url": "https://www.health.vic.gov.au/health-advisories/poisonous-mushrooms-growing-victoria"
+    },
+    "status": "poisonous"
+  },
+  "Amanita citrina": {
+    "name": "Мухомор поганковидный",
+    "reference": "Справочник относит этот вид к несъедобным. Он может быть похож на смертельно ядовитые мухоморы.",
+    "scientificName": "Amanita citrina",
+    "source": {
+      "title": "Норвежский микологический справочник Normlisten",
+      "url": "https://soppognyttevekster.no/normlisten/gul-fluesopp/"
+    },
+    "status": "inedible"
+  },
+  "Amanita muscaria": {
+    "name": "Мухомор красный",
+    "reference": "Справочник относит этот вид к ядовитым.",
+    "scientificName": "Amanita muscaria",
+    "source": {
+      "title": "Норвежский микологический справочник Normlisten",
+      "url": "https://soppognyttevekster.no/normlisten/rod-fluesopp/"
+    },
+    "status": "poisonous"
+  },
+  "Amanita pantherina": {
+    "name": "Мухомор пантерный",
+    "reference": "Справочник относит этот вид к ядовитым.",
+    "scientificName": "Amanita pantherina",
+    "source": {
+      "title": "Норвежский микологический справочник Normlisten",
+      "url": "https://soppognyttevekster.no/normlisten/panterfluesopp/"
+    },
+    "status": "poisonous"
+  },
+  "Amanita phalloides": {
+    "name": "Бледная поганка",
+    "reference": "Смертельно ядовитый вид. Содержит аматоксины, способные вызвать тяжёлое поражение печени.",
+    "scientificName": "Amanita phalloides",
+    "source": {
+      "title": "Токсикологический центр Университета Юты",
+      "url": "https://poisoncontrol.utah.edu/news/2021/08/mushroom-ingestion-diagnosis-and-management"
+    },
+    "status": "poisonous"
+  },
+  "Amanita rubescens": {
+    "name": "Мухомор серо-розовый",
+    "reference": "Справочник указывает на условную съедобность вида и ядовитость в сыром виде.",
+    "scientificName": "Amanita rubescens",
+    "source": {
+      "title": "Норвежский микологический справочник Normlisten",
+      "url": "https://soppognyttevekster.no/normlisten/rodnende-fluesopp/"
+    },
+    "status": "conditional"
+  },
+  "Boletus edulis": {
+    "name": "Белый гриб",
+    "reference": "ФАО относит этот вид к съедобным грибам.",
+    "scientificName": "Boletus edulis",
+    "source": {
+      "title": "ФАО, обзор дикорастущих съедобных грибов",
+      "url": "https://www.fao.org/4/y5489e/y5489e06.htm"
+    },
+    "status": "edible"
+  },
+  "Mycena galericulata": {
+    "name": "Мицена колпаковидная",
+    "reference": "Справочники расходятся в оценке съедобности этого вида.",
+    "scientificName": "Mycena galericulata",
+    "source": {
+      "title": "Микологический справочник First Nature",
+      "url": "https://www.first-nature.com/fungi/mycena-galericulata.php"
+    },
+    "status": "unknown"
+  },
+  "Russula cyanoxantha": {
+    "name": "Сыроежка сине-жёлтая",
+    "reference": "Справочник относит этот вид к съедобным.",
+    "scientificName": "Russula cyanoxantha",
+    "source": {
+      "title": "Северный совет министров, справочник по видам грибов",
+      "url": "https://norden.diva-portal.org/smash/get/diva2%3A733528/fulltext01.pdf#page=367"
+    },
+    "status": "edible"
+  },
+  "Russula ochroleuca": {
+    "name": "Сыроежка охристая",
+    "reference": "Норвежский справочник относит этот вид к съедобным.",
+    "scientificName": "Russula ochroleuca",
+    "source": {
+      "title": "Норвежский микологический справочник Normlisten",
+      "url": "https://soppognyttevekster.no/normlisten/skarp-gulkremle/"
+    },
+    "status": "edible"
+  },
+  "Russula vesca": {
+    "name": "Сыроежка пищевая",
+    "reference": "Норвежский справочник относит этот вид к съедобным.",
+    "scientificName": "Russula vesca",
+    "source": {
+      "title": "Норвежский микологический справочник Normlisten",
+      "url": "https://soppognyttevekster.no/normlisten/nottekremle/"
+    },
+    "status": "edible"
+  }
+}

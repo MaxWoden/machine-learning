@@ -1,0 +1,13 @@
+actual/predicted,Agaricus campestris,Agaricus xanthodermus,Amanita citrina,Amanita muscaria,Amanita pantherina,Amanita phalloides,Amanita rubescens,Boletus edulis,Mycena galericulata,Russula cyanoxantha,Russula ochroleuca,Russula vesca
+Agaricus campestris,16,4,0,0,0,1,1,0,0,0,1,1
+Agaricus xanthodermus,5,11,1,0,0,1,0,0,0,0,0,1
+Amanita citrina,0,0,9,0,0,0,1,0,0,0,0,0
+Amanita muscaria,0,1,0,21,0,0,0,0,1,0,1,0
+Amanita pantherina,0,1,0,0,16,1,1,0,0,0,2,0
+Amanita phalloides,0,2,1,0,1,15,0,0,0,0,1,2
+Amanita rubescens,0,2,1,0,2,0,11,1,0,3,1,3
+Boletus edulis,0,2,1,0,0,0,0,21,0,0,0,0
+Mycena galericulata,1,1,0,0,0,0,1,2,17,0,1,1
+Russula cyanoxantha,0,2,0,0,0,0,2,0,0,12,4,4
+Russula ochroleuca,0,1,0,0,1,0,2,0,0,1,17,2
+Russula vesca,3,0,0,0,0,1,1,2,0,1,3,13

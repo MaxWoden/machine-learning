@@ -1,0 +1,7 @@
+f5-tts==1.1.15
+torch==2.8.0
+torchaudio==2.8.0
+transformers>=4.46,<5
+fastapi>=0.115,<1
+uvicorn>=0.32,<1
+num2words==0.5.14
